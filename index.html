@@ -27,8 +27,8 @@
   <section class="card">
     <h2>In short</h2>
     <ul>
-      <li>Your check-ins, worries, journal entries and conversations are stored <strong>only on your iPhone</strong>. We can't see them.</li>
-      <li>There is no account, no advertising, no tracking and no analytics.</li>
+      <li>Your check-ins, worries, journal entries and conversations are stored <strong>on your iPhone</strong>. We can't see them unless you choose to share them with your care team.</li>
+      <li>No account is needed, and there is no advertising, tracking or analytics. An account (Sign in with Apple) is used only if you share with a care team, or if you are a professional.</li>
       <li>If you use the AI companion (the Talk tab), your recent messages are sent to Google's Gemini service through our server to get a reply. Our server does not store or log what you write.</li>
       <li>You can turn the companion off in Settings; then nothing you write ever leaves your phone.</li>
     </ul>
@@ -41,7 +41,18 @@
     <p>To keep the service safe and within budget, the server keeps, for each installation, a random device identifier created by Apple's App Attest (which proves the request comes from a genuine copy of the app) and daily counts of messages and estimated cost. These counters contain no message content and are deleted automatically about 13 months after last use.</p>
     <p>The companion is an AI, can make mistakes, and is not a therapist, doctor or emergency service.</p>
 
-    <h2>Reminders and Face ID</h2>
+    <h2>Sharing with your care team (optional)</h2>
+<p>You can invite a doctor, therapist or other health professional to see your records. Only professionals who registered with their credentials and were approved by ZenBa can accept an invite, and only with a code you give them.</p>
+<ul>
+<li><strong>Your account:</strong> you sign in with Apple. We store a one-way hash of Apple's user identifier and the name you enter; we don't store your email.</li>
+<li><strong>What is shared:</strong> while at least one professional is on your care team, the app sends your check-ins, worries and thought records, small wins and your conversations with the AI companion to our server on Google Cloud (Firestore, United States), encrypted in transit and at rest. The professionals on your team can read them, and can ask Google's Gemini (through our server) for a summary of patterns, which is stored with your records. They can leave you notes.</li>
+<li><strong>Your control:</strong> you see who is on your team and an access log of each time they joined, viewed your records, made a summary or left a note. You can remove anyone at any time; they lose access at once. When nobody is left on your team, everything you shared is deleted from the server. Deleting your account deletes all of it, including notes and the access log.</li>
+<li>Professionals are not monitoring in real time. In an emergency, call 988 or 911.</li>
+<li>Professionals' accounts hold their name, role, organization, license number and specialty, which ZenBa uses to verify them; your care team sees their name, role and organization.</li>
+</ul>
+<p>Google processes this data as our service provider and does not use it to train models. We don't sell or share it with anyone else.</p>
+
+<h2>Reminders and Face ID</h2>
     <p>Reminders are scheduled on your iPhone by iOS; no server is involved. If you turn on the Face ID lock, iOS checks your face or passcode; the app never receives biometric data.</p>
 
     <h2>Children</h2>
@@ -51,6 +62,7 @@
     <ul>
       <li>Turn off the companion in Settings at any time.</li>
       <li>Delete all data in Settings → Delete all my data, or delete the app.</li>
+<li>Remove professionals or delete your account in Settings → My care team.</li>
       <li>To ask about or delete server-side usage counters, email <a href="mailto:zenbainc@gmail.com">zenbainc@gmail.com</a>.</li>
     </ul>
 
@@ -64,13 +76,23 @@
   <section class="card" id="zh" lang="zh-Hans">
     <h2>隐私政策（中文）</h2>
     <ul>
-      <li>你的每日记录、担忧、日记和对话<strong>只保存在你的 iPhone 上</strong>，我们无法看到。</li>
-      <li>没有账号、没有广告、没有追踪，也没有数据分析。</li>
+      <li>你的每日记录、担忧、日记和对话<strong>保存在你的 iPhone 上</strong>。除非你选择分享给医护团队，我们无法看到。</li>
+      <li>无需账号，没有广告、追踪或数据分析。只有在你与医护团队分享，或你是专业人员时，才会使用账号（通过 Apple 登录）。</li>
       <li>使用 AI 陪伴（“倾诉”）时，你最近的消息会经由我们的服务器发送给 Google 的 Gemini 以生成回复。我们的服务器不会保存或记录你写的内容。</li>
       <li>你可以在设置中关闭 AI 陪伴，之后你写的任何内容都不会离开手机。</li>
     </ul>
     <p>为了安全和控制费用，服务器会为每个安装保留一个由 Apple App Attest 生成的随机设备标识，以及每天的消息数量和估算费用。这些计数不包含任何消息内容，并会在最后一次使用约 13 个月后自动删除。Google 作为我们的服务提供商处理这些数据，不会用于训练模型。</p>
-    <p>提醒由 iOS 在手机上安排，不经过服务器。开启面容 ID 锁后，由 iOS 进行验证，应用不会获得任何生物识别数据。</p>
+    <h3>与医护团队分享（可选）</h3>
+<p>你可以邀请医生、心理咨询师或其他医护专业人员查看你的记录。只有提交执业信息并经 ZenBa 审核通过的专业人员，在拿到你给的邀请码后才能加入。</p>
+<ul>
+<li>你通过 Apple 登录。我们只保存 Apple 用户标识的单向哈希值和你填写的名字，不保存你的邮箱。</li>
+<li>只要你的医护团队里有人，应用就会把你的每日记录、担忧和思维记录、小小成就以及你和 AI 陪伴的对话发送到我们在 Google Cloud（Firestore，美国）上的服务器，传输和存储均加密。团队成员可以查看这些内容，可以通过我们的服务器请 Google Gemini 生成规律总结（总结会与你的记录一起保存），也可以给你留言。</li>
+<li>你能看到团队成员名单，以及每次加入、查看、生成总结和留言的记录。你可以随时移除任何人，对方会立即失去访问权限。团队里没有人时，你分享的全部内容会从服务器删除；删除账号会删除所有内容，包括留言和查看记录。</li>
+<li>专业人员不会实时监控。紧急情况请拨打 988 或 911。</li>
+</ul>
+<p>Google 作为我们的服务提供商处理这些数据，不会用于训练模型。我们不会出售或向其他人提供这些数据。</p>
+
+<p>提醒由 iOS 在手机上安排，不经过服务器。开启面容 ID 锁后，由 iOS 进行验证，应用不会获得任何生物识别数据。</p>
     <p>安心是基于认知行为疗法技巧的自助工具，不提供诊断或治疗。如在美国遇到危机，请拨打或发短信到 <strong>988</strong>；紧急情况请拨打 <strong>911</strong>。</p>
     <p>如有问题或需删除服务器上的使用计数，请发邮件至 <a href="mailto:zenbainc@gmail.com">zenbainc@gmail.com</a>。</p>
   </section>
