@@ -21,7 +21,7 @@
 <body>
 <main>
   <h1>Lull · 安心 for Meta Quest</h1>
-  <p class="meta">Privacy Policy · Effective December 21, 2026 · Provided by ZenBa · <a href="mailto:zenbainc@gmail.com">zenbainc@gmail.com</a></p>
+  <p class="meta">Privacy Policy · Effective December 24, 2026 · Provided by ZenBa · <a href="mailto:zenbainc@gmail.com">zenbainc@gmail.com</a></p>
   <p class="lang"><a href="#zh">中文版本</a> · <a href="../">Lull for iPhone</a></p>
 
   <section class="card">
@@ -44,10 +44,18 @@
     <h2>The optional Talk add-on</h2>
     <ul>
       <li><strong>Microphone</strong>: Lull asks for microphone permission the first time you start a talk. The microphone is on only while a talk is open, and Lull shows when it is listening. Without the Talk add-on, Lull never uses the microphone.</li>
-      <li><strong>Your voice and the companion's replies</strong> are streamed to Lull's server and to Google's AI service (Vertex AI, part of Google Cloud) so the companion can understand you and answer. We do not record or save your voice or what you say. Under Google Cloud's terms, Google does not use this data to train its models.</li>
+      <li><strong>Your voice and the companion's replies</strong> are streamed to Lull's server and to Google's AI service (Vertex AI, part of Google Cloud) so the companion can understand you and answer. This uses a third-party large language model (Google's Gemini, through Vertex AI). We do not record or save your voice or what you say. Google acts only as our service provider under the Google Cloud terms and data processing addendum: it processes the talk only to produce the companion's replies, does not use it to train its models, and we have turned off Google's optional caching, so it is not kept after each reply.</li>
       <li><strong>Your Meta user ID</strong>: when you start a talk, Meta gives Lull a one-time proof of who you are. Lull's server checks it with Meta to confirm that you own Lull and have an active Talk subscription, including when your monthly period renews.</li>
-      <li><strong>Minutes used</strong>: the server keeps a count of your talk minutes against your monthly allowance, stored under a scrambled (hashed) form of your Meta user ID. It holds no name, email or conversation. The count is deleted 90 days after your subscription ends, or sooner if you ask us.</li>
-      <li><strong>Who processes it</strong>: Lull's server runs on Google Cloud in the United States. We do not share your information with anyone else.</li>
+      <li><strong>Minutes used</strong>: the server keeps a count of your talk minutes against your monthly allowance, stored under a scrambled (hashed) form of your Meta user ID. It holds no name, email or conversation. The count is deleted automatically 30 days after your subscription ends (or 30 days after you last opened Talk, if you never subscribed), or at once when you ask (see below).</li>
+      <li><strong>Who processes it</strong>: Lull's server runs on Google Cloud in the United States. Google is our only service provider; we do not share, sell or rent your information to anyone else, and we never use it for advertising or to train AI.</li>
+    </ul>
+
+    <h2 id="delete">Deleting your data</h2>
+    <ul>
+      <li><strong>In the app</strong>: open Settings in Lull and choose <strong>Delete my Talk data</strong>. Your minute counts, subscription period and hashed ID are erased from Lull's server straight away.</li>
+      <li><strong>By email</strong>: write to <a href="mailto:zenbainc@gmail.com?subject=Delete%20my%20Lull%20data">zenbainc@gmail.com</a> with the subject "Delete my Lull data". We delete it without delay and confirm by reply.</li>
+      <li><strong>Automatically</strong>: everything the server keeps has a delete date. It is erased once it is no longer needed: 30 days after a subscription ends, and right away when Meta asks or the law requires it. Your settings live only on your headset and go when you uninstall Lull.</li>
+      <li>There is nothing else to delete: we never keep recordings, transcripts, names or emails from the app.</li>
     </ul>
 
     <h2>Meta</h2>
@@ -70,9 +78,10 @@
       <li>平静的海湾和里面的练习可以离线使用，不收集任何关于你的信息。</li>
       <li>只有当你选择可选的<strong>"聊聊"</strong>附加订阅时，安心才会联网，让你用语音和它温暖的陪伴者交谈：</li>
       <li>麦克风：第一次开始聊天时才会请求麦克风权限；只在聊天进行时开启，并会显示正在聆听。没有订阅就从不使用麦克风。</li>
-      <li>你的声音和陪伴者的回复会传送到安心的服务器和 Google 的 AI 服务（Google Cloud 的 Vertex AI），用于理解和回应你。我们不录音，也不保存你说的内容。根据 Google Cloud 条款，Google 不会用这些数据训练模型。</li>
+      <li>你的声音和陪伴者的回复会传送到安心的服务器和 Google 的 AI 服务（Google Cloud 的 Vertex AI），用于理解和回应你。我们不录音，也不保存你说的内容。这使用了第三方大语言模型（通过 Vertex AI 使用 Google 的 Gemini）。Google 只作为我们的服务提供方，按照 Google Cloud 条款和数据处理附录，只为生成陪伴者的回复而处理对话，不会用它训练模型；我们已关闭 Google 的可选缓存，每次回复后不会保留。</li>
       <li>Meta 用户 ID：开始聊天时，Meta 会给安心一个一次性证明，服务器用它向 Meta 确认你拥有安心并有有效的订阅（包括每月续期时间）。</li>
-      <li>服务器只记录你本月用了多少分钟，以加密（哈希）后的 Meta 用户 ID 保存，不含姓名、邮箱或聊天内容；订阅结束 90 天后删除，你也可以随时要求删除。服务器位于美国的 Google Cloud，我们不与其他任何人分享你的信息。</li>
+      <li>服务器只记录你本月用了多少分钟，以加密（哈希）后的 Meta 用户 ID 保存，不含姓名、邮箱或聊天内容；订阅结束 30 天后自动删除（从未订阅则在最后一次打开聊天 30 天后删除）。服务器位于美国的 Google Cloud，Google 是唯一的服务提供方，我们不与其他任何人分享、出售或出租你的信息。</li>
+      <li><strong>删除你的数据</strong>：在安心的“设置”里选择<strong>“删除我的聊天数据”</strong>，服务器上的记录会立即删除；也可以发邮件到 <a href="mailto:zenbainc@gmail.com?subject=Delete%20my%20Lull%20data">zenbainc@gmail.com</a>，我们会及时删除并回复确认。我们从不保存录音、聊天记录、姓名或邮箱。</li>
       <li>你的设置（语言、引导语音、水声和音乐、海湾或自己的房间）只保存在你的头显上，卸载应用即删除。</li>
       <li>手部和手柄追踪由头显完成，只在当下用于触碰按钮和光；安心不保存也不发送。</li>
       <li>"此时此刻"可以通过头显的透视画面显示你周围的环境。画面由头显自己绘制，安心无法看到、截取或保存摄像头图像。</li>
